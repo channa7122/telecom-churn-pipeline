@@ -1,0 +1,16 @@
+# dbt specific
+target/
+dbt_packages/
+logs/
+
+# Python specific
+__pycache__/
+venv/
+*.pyc
+
+# System specific
+.DS_Store
+
+# Secrets 
+profiles.yml
+secrets.json
